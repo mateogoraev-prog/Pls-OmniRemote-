@@ -9,7 +9,6 @@ targets:
     platform: iOS
     sources:
       - path: Sources
-      - path: Assets.xcassets
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.mategoraev.omniremote
